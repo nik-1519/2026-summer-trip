@@ -155,11 +155,9 @@
   </div>
   <div class="tabs">
     <button class="tab-btn active" data-tab="overview">Overview</button>
-    <button class="tab-btn" data-tab="danville">Journey to Danville</button>
-    <button class="tab-btn" data-tab="bayarea">SF &amp; Santa Cruz</button>
-    <button class="tab-btn" data-tab="optionA">Return · Option A</button>
-    <button class="tab-btn" data-tab="optionB">Return · Option B</button>
-    <button class="tab-btn" data-tab="optionC">Return · Option C</button>
+    <button class="tab-btn" data-tab="sanjose">Journey to San Jose</button>
+    <button class="tab-btn" data-tab="bayarea">Bay Area &amp; Perseids</button>
+    <button class="tab-btn" data-tab="return">Return Journey</button>
     <button class="tab-btn" data-tab="archive">Archive · Trip 1</button>
   </div>
 </div>
@@ -167,55 +165,52 @@
 <!-- ======================= OVERVIEW ======================= -->
 <div class="tab-panel active" id="tab-overview">
   <div class="hero">
-    <div class="eyebrow">Family Road Trip · Revision 2</div>
-    <h2>Redmond → Danville → Santa Cruz → Home</h2>
-    <p class="lede">A restructured version of the original Pacific Coast plan: an after-lunch Friday departure, a stay with cousins in Danville, four nights based in the Bay Area, and a return leg with three options — two routed through Crater Lake as a day-stop, one skipping it entirely for a lighter, more stop-and-go pace. Pick one once lodging and group energy are clearer.</p>
+    <div class="eyebrow">Family Road Trip · Revision 3</div>
+    <h2>Redmond → San Jose → Eureka → Crater Lake → Home</h2>
+    <p class="lede">A San Jose base (cousin's house) replaces the Danville/Santa Cruz plan — same two-car Friday-night workaround for Taekwondo testing, four exploration days covering SF, Santa Cruz, Monterey and Big Sur, two shots at the Perseids near peak night, and a return leg that hugs the coast to Eureka before cutting inland to Crater Lake.</p>
     <div class="stat-row">
-      <div class="stat"><div class="n">9-10</div><div class="l">Days</div></div>
+      <div class="stat"><div class="n">8</div><div class="l">Days</div></div>
       <div class="stat"><div class="n">9</div><div class="l">People</div></div>
-      <div class="stat"><div class="n">~1,900</div><div class="l">Miles (Option A)</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Perseid nights</div></div>
       <div class="stat"><div class="n">2</div><div class="l">States</div></div>
-      <div class="stat"><div class="n">6-7hr</div><div class="l">Max driving / day</div></div>
+      <div class="stat"><div class="n">6-8hr</div><div class="l">Driving days</div></div>
     </div>
   </div>
 
-  <div class="section-label">Full route — Option A shown</div>
+  <div class="section-label">Full route</div>
   <div class="map-wrap"><div class="leaflet-map" id="map-overview"></div></div>
-  <div class="map-caption"><span>Redmond → Danville → Santa Cruz → Medford → Crater Lake → Roseburg → Redmond</span><span>Option B swaps in Crescent City, Option C skips Crater Lake entirely — see each return tab for its own map</span></div>
+  <div class="map-caption"><span>Redmond → Grants Pass → San Jose → Eureka (coastal) → Crater Lake → Union Creek → Roseburg → Redmond</span><span>See each tab for day-by-day detail and alternate stops</span></div>
 
   <div class="section-label">Route at a glance</div>
   <div class="rail">
-    <div class="rail-item"><div class="d">Fri Aug 7</div><div class="t">Redmond → Grants Pass, OR</div><div class="s">Two cars, staggered — in-laws leave ~1:30-2pm with the original stops; family of 4 leaves ~6-6:30pm after Taekwondo testing and drives straight through, arriving ~1am</div></div>
-    <div class="rail-item"><div class="d">Sat Aug 8</div><div class="t">Grants Pass → Danville, CA</div><div class="s">Ashland · Mt Shasta vista points + lunch · Sundial Bridge · arrive cousin's house by evening</div></div>
-    <div class="rail-item"><div class="d">Sun Aug 9</div><div class="t">San Francisco day trip</div><div class="s">Golden Gate vista · Sausalito · Fisherman's Wharf · Ghirardelli Square</div></div>
-    <div class="rail-item"><div class="d">Mon Aug 10</div><div class="t">Relocate: Danville → Santa Cruz</div><div class="s">Beach Boardwalk · West Cliff Drive</div></div>
-    <div class="rail-item"><div class="d">Tue–Wed Aug 11-12</div><div class="t">Santa Cruz base</div><div class="s">Natural Bridges · beach days · optional Monterey/Cannery Row half-day</div></div>
-    <div class="rail-item"><div class="d">Thu Aug 13</div><div class="t">Santa Cruz → return leg begins</div><div class="s">Medford (Opt A) · Crescent City (Opt B) · Redding (Opt C, skips Crater Lake) — see each return tab</div></div>
-    <div class="rail-item"><div class="d">Fri Aug 14</div><div class="t">Crater Lake day-stop (Opt A/B) or Eugene leg (Opt C)</div><div class="s">Opt A/B: enter south, exit north, no backtracking, ~2.5-3hrs at the rim. Opt C: vista points + a river stop instead.</div></div>
-    <div class="rail-item"><div class="d">Sat Aug 15</div><div class="t">→ Redmond, WA</div><div class="s">All three options converge back on I-5 for the final day home</div></div>
-    <div class="rail-item"><div class="d">alt. Sun Aug 16</div><div class="t">Split Saturday into two easy days</div><div class="s">If a buffer day is wanted instead of a Saturday finish</div></div>
+    <div class="rail-item"><div class="d">Fri Aug 7</div><div class="t">Redmond → Grants Pass, OR</div><div class="s">Two cars, staggered — in-laws leave ~1:30-2pm with scenic stops; family of 4 leaves ~6-6:30pm after Taekwondo testing, drives straight through, arriving ~1am</div></div>
+    <div class="rail-item"><div class="d">Sat Aug 8</div><div class="t">Grants Pass → San Jose, CA</div><div class="s">Ashland · Mt Shasta vista points + lunch · Sundial Bridge · arrive cousin's house by evening</div></div>
+    <div class="rail-item"><div class="d">Sun Aug 9</div><div class="t">Family day</div><div class="s">Unstructured — maybe a short 2hr window to step out, nothing planned</div></div>
+    <div class="rail-item"><div class="d">Mon Aug 10</div><div class="t">San Francisco day trip</div><div class="s">Golden Gate vista · Sausalito · Fisherman's Wharf · Ghirardelli Square</div></div>
+    <div class="rail-item"><div class="d">Tue Aug 11</div><div class="t">Santa Cruz + Mystery Spot</div><div class="s">Beach Boardwalk, Mystery Spot, evening Perseids at Mt Hamilton (pre-peak night)</div></div>
+    <div class="rail-item"><div class="d">Wed Aug 12</div><div class="t">Monterey + Big Sur</div><div class="s">17-Mile Drive, Bixby Bridge, McWay Falls, evening Perseids at Pfeiffer Big Sur SP — <strong>actual peak night</strong></div></div>
+    <div class="rail-item"><div class="d">Thu Aug 13</div><div class="t">San Jose → Eureka, CA (coastal)</div><div class="s">Jenner · Point Arena Lighthouse · Mendocino Village</div></div>
+    <div class="rail-item"><div class="d">Fri Aug 14</div><div class="t">Eureka → Crater Lake (day-stop) → Union Creek, OR</div><div class="s">Enter south, tour the rim, overnight at the Maple Leaf Motel — booked</div></div>
+    <div class="rail-item"><div class="d">Sat Aug 15</div><div class="t">Union Creek → Redmond, WA</div><div class="s">Rogue Gorge · Colliding Rivers · Skinner Butte — home by nightfall</div></div>
   </div>
 
-  <div class="section-label">Three return options — the only thing that differs</div>
   <div class="compare-note">
-    <div>
-      <strong>Everything through Wed Aug 12 is identical</strong> across all three — same outbound route, same Bay Area block. They diverge only on <strong>Thursday Aug 13 through Saturday Aug 15</strong>: <strong>Option A</strong> stages from Medford and day-stops at Crater Lake (easiest of the two park routes). <strong>Option B</strong> stages from Crescent City with redwood-coast scenery, also day-stopping at Crater Lake, but with a harder Friday. <strong>Option C</strong> skips Crater Lake entirely and spreads several shorter, easier stops — Old Sacramento, mountain vista points, a river swimming hole, Silver Falls — across three lighter days.
-    </div>
+    This is now a single committed plan rather than parallel options — the Danville-based Options A/B/C from earlier planning are preserved in the Archive tab for reference, but this coastal San Jose version supersedes them.
   </div>
 
   <div class="callout urgent">
-    ⚠️ <strong>Time-sensitive:</strong> if any in-park Crater Lake lodging is still being considered as a fallback for Options A or B, availability for mid-August books up to 365 days out — check now. Both of those options assume a <strong>day-stop only</strong>, no overnight at the park.
+    ⭐ <strong>Perseids, split-group possibility:</strong> the plan books two viewing nights (Tue pre-peak at Mt Hamilton, Wed actual peak at Pfeiffer Big Sur SP). If it ends up being just the 4 of you both nights, worth confirming with the in-laws that they're comfortable holding down the house solo both evenings before this locks in.
   </div>
 </div>
-<!-- ======================= JOURNEY TO DANVILLE ======================= -->
-<div class="tab-panel" id="tab-danville">
+<!-- ======================= JOURNEY TO SAN JOSE ======================= -->
+<div class="tab-panel" id="tab-sanjose">
   <div class="hero">
     <div class="eyebrow">Fri Aug 7 – Sat Aug 8</div>
-    <h2>The journey to Danville</h2>
-    <p class="lede">Two cars, staggered departures on Friday to work around the kids' Taekwondo testing — the in-laws leave in the afternoon with the original stops, the family of 4 leaves after testing and drives straight through. Both converge at the same hotel in Grants Pass by ~1am. Saturday starts later to recover, then follows the original route and stops to Danville.</p>
+    <h2>The journey to San Jose</h2>
+    <p class="lede">Same two-car workaround as before for Friday's Taekwondo testing — the in-laws leave in the afternoon with the original stops, the family of 4 leaves after testing and drives straight through. Both converge at the same hotel in Grants Pass by ~1am. Saturday continues south to the new base: 312 Lassenpark Cir, San Jose.</p>
     <div class="stat-row">
       <div class="stat"><div class="n">2</div><div class="l">Driving days</div></div>
-      <div class="stat"><div class="n">~800</div><div class="l">Total miles</div></div>
+      <div class="stat"><div class="n">~842</div><div class="l">Total miles</div></div>
       <div class="stat"><div class="n">2</div><div class="l">Cars, staggered</div></div>
       <div class="stat"><div class="n">Sat eve</div><div class="l">Arrival</div></div>
     </div>
@@ -245,8 +240,8 @@
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Sat · Aug 8</div><h3>Grants Pass, OR → Danville, CA</h3></div>
-      <div class="meta">~382 mi · ~6h drive</div>
+      <div><div class="date">Sat · Aug 8</div><h3>Grants Pass, OR → San Jose, CA</h3></div>
+      <div class="meta">~424 mi · ~6h35m drive</div>
     </div>
     <div class="day-body">
       <div class="stop"><div class="time">10:30-11am</div><div class="content"><strong>Depart after a late breakfast</strong><p>Later start deliberately, to let Car B's group recover from the night drive.</p></div></div>
@@ -255,29 +250,40 @@
       <div class="stop"><div class="time">2:30-3:15pm</div><div class="content"><strong>Lunch — Yaks on the 5, Dunsmuir</strong><span class="tag veg">Veg options</span><p>Formerly "Yak's Shack." Confirm current vegetarian menu for a group of 9.</p><div class="indian-card"><span class="name">🍛 Indian backup — Hari Om Shri Ram, Mount Shasta</span>531 Chestnut St · +1 530-918-6300 · North Indian, family-run.</div></div></div>
       <div class="stop"><div class="time">3:45pm</div><div class="content"><strong>Mount Shasta Vista Point, Castella</strong><span class="tag flag">Scenic</span><p>Closer, more dramatic Shasta + Castle Crags view. Photo stop only.</p></div></div>
       <div class="stop"><div class="time">4:30-5:15pm</div><div class="content"><strong>Sundial Bridge, Redding</strong><span class="tag flag">Scenic</span><p>Glass-decked pedestrian bridge, flat and accessible, free parking.</p></div></div>
-      <div class="stop"><div class="time">~7-7:30pm</div><div class="content"><strong>Arrive Danville</strong><p>Comfortably inside the 9pm target, with real buffer if anything runs long.</p></div></div>
+      <div class="stop"><div class="time">~7:30-8:15pm</div><div class="content"><strong>Arrive San Jose</strong><p>312 Lassenpark Cir — ~35-45 min later than the old Danville arrival estimate, still comfortably before bed.</p></div></div>
       <div class="map-wrap"><div class="leaflet-map" id="map-A2"></div></div>
-      <div class="map-caption"><span>Day 2 route</span><span>382 mi</span></div>
+      <div class="map-caption"><span>Day 2 route</span><span>424 mi</span></div>
     </div>
   </div>
 </div>
-<!-- ======================= SF & SANTA CRUZ ======================= -->
+<!-- ======================= BAY AREA & PERSEIDS ======================= -->
 <div class="tab-panel" id="tab-bayarea">
   <div class="hero">
     <div class="eyebrow">Sun Aug 9 – Wed Aug 12</div>
-    <h2>SF &amp; Santa Cruz</h2>
-    <p class="lede">Four nights based in the Bay Area: an SF day trip out of Danville, then a single relocation to Santa Cruz for beach days — no backtracking, since Santa Cruz is already where the return trip begins.</p>
+    <h2>Bay Area &amp; Perseids</h2>
+    <p class="lede">Four days based from San Jose — a family day, then SF, Santa Cruz/Mystery Spot, and Monterey/Big Sur, with two Perseid nights layered in: a lighter pre-peak session Tuesday, and the actual peak night Wednesday.</p>
     <div class="stat-row">
-      <div class="stat"><div class="n">4</div><div class="l">Nights</div></div>
-      <div class="stat"><div class="n">1</div><div class="l">Relocation</div></div>
-      <div class="stat"><div class="n">2</div><div class="l">Flex beach days</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Days</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">Relocations</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Perseid nights</div></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Sun · Aug 9</div><h3>San Francisco day trip</h3></div>
-      <div class="meta">Based from Danville</div>
+      <div><div class="date">Sun · Aug 9</div><h3>Family day</h3></div>
+      <div class="meta">Unstructured</div>
+    </div>
+    <div class="day-body">
+      <div class="stop"><div class="time">All day</div><div class="content"><strong>With the family</strong><p>Nothing planned by design.</p></div></div>
+      <div class="stop"><div class="time">Optional, ~2hrs max</div><div class="content"><strong>Short window to step out</strong><p>Given the tight window, best kept close — nothing here requires a real drive. A local park or a quick errand fits better than a destination.</p></div></div>
+    </div>
+  </div>
+
+  <div class="day">
+    <div class="day-head">
+      <div><div class="date">Mon · Aug 10</div><h3>San Francisco day trip</h3></div>
+      <div class="meta">Based from San Jose · ~50 min each way</div>
     </div>
     <div class="day-body">
       <div class="stop"><div class="time">Morning</div><div class="content"><strong>Golden Gate Bridge Vista Point</strong><span class="tag flag">Scenic</span><p>Battery Spencer / Vista Point on the Marin side — the classic bridge + skyline shot.</p></div></div>
@@ -285,236 +291,106 @@
       <div class="stop"><div class="time">Midday</div><div class="content"><strong>Fisherman's Wharf</strong><p>Pier 39 sea lions, food.</p></div></div>
       <div class="stop"><div class="time">Afternoon</div><div class="content"><strong>Ghirardelli Square</strong><p>10-min walk from the Wharf. Easiest piece to trim if the day is running long.</p></div></div>
       <div class="callout">A genuinely full day once SF traffic and parking are factored in — Ghirardelli/Wharf is the most trimmable piece if energy runs low.</div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-A3"></div></div>
-      <div class="map-caption"><span>SF day-trip loop</span><span>~85 mi round trip from Danville</span></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-SJ1"></div></div>
+      <div class="map-caption"><span>SF day-trip loop</span><span>~100 mi round trip from San Jose</span></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Mon · Aug 10</div><h3>Relocate: Danville → Santa Cruz</h3></div>
-      <div class="meta">~80 mi · ~1.5-2h drive</div>
+      <div><div class="date">Tue · Aug 11</div><h3>Santa Cruz + Mystery Spot + Perseids (pre-peak)</h3></div>
+      <div class="meta">~32 mi each way via Hwy 17</div>
     </div>
     <div class="day-body">
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Depart Danville, arrive early-mid afternoon</strong><p>One relocation, no backtracking — Santa Cruz is already the return trip's starting point.</p></div></div>
-      <div class="stop"><div class="time">Afternoon</div><div class="content"><strong>Santa Cruz Beach Boardwalk</strong><span class="tag flag">Scenic</span><p>Classic seaside amusement park — nostalgic, good for the kids, no hiking required.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>West Cliff Drive</strong><p>Paved oceanfront path, lighthouse, surfers — easy for grandparents.</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-A4"></div></div>
-      <div class="map-caption"><span>Danville → Santa Cruz</span><span>~80 mi</span></div>
+      <div class="stop"><div class="time">Late morning</div><div class="content"><strong>Mystery Spot</strong><span class="tag book">Book ahead</span><p>Tours every 30 min, arrive 30 min early or lose the slot. $5 parking, cash/check only.</p></div></div>
+      <div class="stop"><div class="time">Midday-afternoon</div><div class="content"><strong>Santa Cruz Beach Boardwalk + West Cliff Drive</strong><span class="tag flag">Scenic</span><p>Classic seaside amusement park, then the easy paved oceanfront path.</p></div></div>
+      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Rest window</strong><p>Back to San Jose, downtime before heading out again — this is a two-outing day.</p></div></div>
+      <div class="stop"><div class="time">~9-11pm</div><div class="content"><strong>⭐ Perseids — Mount Hamilton</strong><span class="tag flag">Pre-peak, ~50-70% of peak rate</span><p>~35-45 min from San Jose. Elevation sits above the valley fog layer. Confirm current public night-access hours near Lick Observatory before heading up — the summit gate has closed for restricted-access days in the past.</p></div></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-SJ2"></div></div>
+      <div class="map-caption"><span>Santa Cruz + Mystery Spot + Mt Hamilton</span><span>~32 mi / ~40 mi legs</span></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Tue-Wed · Aug 11-12</div><h3>Santa Cruz base days</h3></div>
-      <div class="meta">No major driving</div>
+      <div><div class="date">Wed · Aug 12</div><h3>Monterey + Big Sur + Perseids (peak night)</h3></div>
+      <div class="meta">~70 mi to Monterey, +37 mi to McWay Falls</div>
     </div>
     <div class="day-body">
-      <div class="stop"><div class="time">Either day</div><div class="content"><strong>Natural Bridges State Beach</strong><span class="tag flag">Scenic</span><p>Tide pools, monarch butterfly grove if timing lines up.</p></div></div>
-      <div class="stop"><div class="time">Optional upgrade</div><div class="content"><strong>Monterey / Cannery Row half-day</strong><p>~45min-1hr away — only if the group has energy for more driving.</p></div></div>
-      <div class="callout teal">Two flexible beach/rest days — deliberately unscheduled. This is the slack in the itinerary before Thursday's long transit day.</div>
+      <div class="callout urgent">This is the big day — full Big Sur push confirmed, Bixby Bridge turnaround kept as the backup if the group runs out of steam.</div>
+      <div class="stop"><div class="time">Morning</div><div class="content"><strong>17-Mile Drive, Pacific Grove Gate</strong><span class="tag flag">Scenic</span><p>$12.50/car, ~17 viewpoints along the coast.</p></div></div>
+      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Cannery Row + lunch in Monterey</strong></div></div>
+      <div class="stop"><div class="time">Early afternoon</div><div class="content"><strong>Bixby Creek Bridge</strong><span class="tag flag">Scenic</span><p>The iconic shot — and the fallback turnaround point if the day is running long.</p></div></div>
+      <div class="stop"><div class="time">Mid-afternoon</div><div class="content"><strong>McWay Falls, Julia Pfeiffer Burns SP</strong><span class="tag flag">Headline stop</span><p>Waterfall onto the beach cove — better light in the afternoon once fog burns off. Trail down has had closures; check current status.</p></div></div>
+      <div class="stop"><div class="time">~9pm-1am</div><div class="content"><strong>⭐ Perseids — Pfeiffer Big Sur State Park</strong><span class="tag flag">Actual peak night</span><p>Rated genuine Bortle 2, set back in the Big Sur River valley with some shielding from the immediate coastal fog. <strong>Check the marine layer forecast that afternoon</strong> — if it's socked in, Chews Ridge (5,082ft, above the fog) is the fallback, but its access road needs high-clearance/4WD in sections, worth weighing if it's not just the 4 of you.</p></div></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-SJ3"></div></div>
+      <div class="map-caption"><span>Monterey + Big Sur + Pfeiffer Big Sur SP</span><span>~110 mi one-way to McWay Falls area</span></div>
     </div>
   </div>
 </div>
-<!-- ======================= OPTION A ======================= -->
-<div class="tab-panel" id="tab-optionA">
+<!-- ======================= RETURN JOURNEY ======================= -->
+<div class="tab-panel" id="tab-return">
   <div class="hero">
-    <div class="eyebrow">Return via Medford, OR</div>
-    <h2>Option A — the easier Friday</h2>
-    <p class="lede">Stages Thursday night in Medford, just 88 miles from Crater Lake's south entrance. Friday — the day that also includes the park visit — stays to a real ~7-7.5hr total. This is the lower-risk option for the grandparents. Picture-worthy stops are marked throughout.</p>
+    <div class="eyebrow">Thu Aug 13 – Sat Aug 15</div>
+    <h2>Return journey — coastal to Eureka, then Crater Lake</h2>
+    <p class="lede">Departs after breakfast Thursday. Coastal Highway 1 stops on the way to Eureka (a hybrid route, not full Highway 1 the whole way — that's genuinely too long for one day), Crater Lake as a day-stop Friday with an overnight nearby at Union Creek, then a scenic-byway finish home Saturday.</p>
     <div class="stat-row">
       <div class="stat"><div class="n">3</div><div class="l">Return days</div></div>
-      <div class="stat"><div class="n">~965</div><div class="l">Return miles</div></div>
-      <div class="stat"><div class="n">~7-7.5h</div><div class="l">Hardest day (Fri)</div></div>
-      <div class="stat"><div class="n">Sat eve</div><div class="l">Arrival</div></div>
-    </div>
-  </div>
-
-  <div class="compare-note">
-    If Crater Lake isn't a must, <strong>Option C</strong> skips it for a lighter three-day pace with more, shorter stops. <strong>Option B</strong> is the same Crater Lake route as this one, staged from Crescent City instead for redwood-coast scenery on Thursday.
-  </div>
-
-  <div class="section-label">Return — via Medford</div>
-
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Thu · Aug 13</div><h3>Santa Cruz → Medford, OR</h3></div>
-      <div class="meta">~421 mi · ~6h50m drive</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Santa Cruz</strong><p>Long transit day — this is the trade you make for an easier Friday. I-5 through the Central Valley is fast but not scenic; the one worthwhile detour is below.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Whiskeytown Lake, near Redding</strong><span class="tag flag">Scenic</span><p>~20-25 min off I-5. Turquoise reservoir, easy lookout near the visitor center — a good lunch-break stretch with a real view, roughly at the day's midpoint.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Medford, OR</strong><span class="tag book">Book ahead</span><p>Positions you just 88 mi / ~2hrs from Crater Lake's south entrance for tomorrow.</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-A5"></div></div>
-      <div class="map-caption"><span>Santa Cruz → Medford</span><span>421 mi</span></div>
+      <div class="stat"><div class="n">~1,030</div><div class="l">Return miles</div></div>
+      <div class="stat"><div class="n">~8h</div><div class="l">Hardest day (Sat)</div></div>
+      <div class="stat"><div class="n">Sat night</div><div class="l">Arrival</div></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Fri · Aug 14</div><h3>Medford → Crater Lake (day-stop) → Roseburg, OR</h3></div>
-      <div class="meta">~190 mi drive + ~2.5-3h at the rim · ~7-7.5h total day</div>
+      <div><div class="date">Thu · Aug 13</div><h3>San Jose → Eureka, CA (coastal)</h3></div>
+      <div class="meta">~340 mi · ~7-7.5h drive</div>
     </div>
     <div class="day-body">
-      <div class="stop"><div class="time">8-8:30am</div><div class="content"><strong>Depart Medford via Hwy 62</strong></div></div>
-      <div class="stop"><div class="time">~10-10:30am</div><div class="content"><strong>Enter park, south entrance</strong><p>Late-morning arrival is the sweet spot — sun high enough for the lake's saturated blue, still ahead of the worst afternoon crowds.</p></div></div>
-      <div class="stop"><div class="time">10:30am-1:30pm</div><div class="content"><strong>Rim Village · Discovery Point · Watchman Overlook</strong><span class="tag flag">Essentials, no hiking</span><p>~2.5-3hrs. Enter south, exit north via Hwy 138 — no backtracking, these viewpoints sit right along that path.</p></div></div>
-      <div class="stop"><div class="time">1:30-4pm</div><div class="content"><strong>North Entrance → Roseburg via Hwy 138</strong><p>"Highway of Waterfalls" — Rogue-Umpqua Scenic Byway.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Roseburg, OR</strong><span class="tag book">Book ahead</span></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-A6"></div></div>
-      <div class="map-caption"><span>Medford → Crater Lake → Roseburg</span><span>190 mi</span></div>
+      <div class="stop"><div class="time">After breakfast</div><div class="content"><strong>Depart San Jose via 101 → Hwy 116 to the coast</strong></div></div>
+      <div class="stop"><div class="time">Late morning</div><div class="content"><strong>Jenner Lookout Point</strong><span class="tag flag">Scenic</span><p>15-20 min. Russian River meets the Pacific — seals often visible.</p></div></div>
+      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Point Arena Lighthouse</strong><span class="tag flag">Scenic</span><p>30-45 min. Tallest lighthouse on the West Coast, climbable, $10.</p></div></div>
+      <div class="stop"><div class="time">Afternoon</div><div class="content"><strong>Mendocino Village</strong><span class="tag flag">Headline stop</span><p>45min-1hr. Classic coastal town — the stop not to cut.</p></div></div>
+      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Eureka, CA</strong><span class="tag book">Book ahead</span><p>Cut back to 101 near Willits/Leggett after Mendocino for the final stretch.</p></div></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-R1"></div></div>
+      <div class="map-caption"><span>San Jose → Eureka (coastal)</span><span>~340 mi</span></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Sat · Aug 15</div><h3>Roseburg, OR → Redmond, WA</h3></div>
-      <div class="meta">~354 mi · ~5h47m drive</div>
+      <div><div class="date">Fri · Aug 14</div><h3>Eureka → Crater Lake (day-stop) → Union Creek, OR</h3></div>
+      <div class="meta">~268 mi drive + ~2.5-3h at the rim</div>
     </div>
     <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Roseburg</strong><p>Comfortable day, real slack for stops.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Skinner Butte Park, Eugene</strong><span class="tag flag">Scenic</span><p>Free, right off I-5. City viewpoint over the Willamette River, easy short walk, big parking lot for two cars.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>🏠 Arrive Redmond, WA</strong><p>Home. If a Sunday-AM buffer is preferred instead, split this into Roseburg→Chehalis (Sat, ~270mi) and Chehalis→Redmond (Sun, ~90mi).</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-A7"></div></div>
-      <div class="map-caption"><span>Roseburg → Redmond</span><span>354 mi</span></div>
-    </div>
-  </div>
-</div>
-<!-- ======================= OPTION B ======================= -->
-<div class="tab-panel" id="tab-optionB">
-  <div class="hero">
-    <div class="eyebrow">Return via Crescent City, CA</div>
-    <h2>Option B — the scenic Friday</h2>
-    <p class="lede">Stages Thursday night on the redwood coast in Crescent City instead of Medford. Real upside: Highway 101 coastal scenery on Thursday. Real cost: Friday — already the day with the park visit — grows from ~7-7.5h to ~8.5-9h total. Everything through Wednesday Aug 12 is identical to Option A.</p>
-    <div class="stat-row">
-      <div class="stat"><div class="n">3</div><div class="l">Return days</div></div>
-      <div class="stat"><div class="n">~1,057</div><div class="l">Return miles</div></div>
-      <div class="stat"><div class="n">~8.5-9h</div><div class="l">Hardest day (Fri)</div></div>
-      <div class="stat"><div class="n">Sat eve</div><div class="l">Arrival</div></div>
-    </div>
-  </div>
-
-  <div class="compare-note">
-    <strong>Aug 7 – Aug 12</strong> are identical between both return options — see the <strong>Journey to Danville</strong> and <strong>SF &amp; Santa Cruz</strong> tabs for that full day-by-day. This tab covers only the differing return leg, Thursday through Saturday. Picture-worthy stops are marked throughout.
-  </div>
-
-  <div class="section-label">Return — via Crescent City</div>
-
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Thu · Aug 13</div><h3>Santa Cruz → Crescent City, CA</h3></div>
-      <div class="meta">~429 mi · ~7h25m drive</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Santa Cruz via US-101 North</strong><p>The whole reason for this option: genuine redwood-coast scenery on the drive up, versus Option A's inland I-5 transit day.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Avenue of the Giants, near Garberville</strong><span class="tag flag">Scenic</span><p>Free, self-guided 31-mile parallel route through old-growth coastal redwoods — roughly on the way, minimal added time versus staying on 101.</p></div></div>
-      <div class="stop"><div class="time">Late afternoon</div><div class="content"><strong>Trees of Mystery / Redwood National Park groves</strong><span class="tag flag">Scenic</span><p>~30 min south of Crescent City. A last redwood stop before the overnight — Lady Bird Johnson Grove is flat and easy if energy allows.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Crescent City, CA</strong><span class="tag book">Book ahead</span><p>Slightly longer than Option A's Medford leg (429 vs 421 mi) — roughly a wash on Thursday, before accounting for stops.</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-B1"></div></div>
-      <div class="map-caption"><span>Santa Cruz → Crescent City</span><span>429 mi</span></div>
+      <div class="stop"><div class="time">7-7:30am</div><div class="content"><strong>Depart Eureka</strong><p>253 mi to the park — the longest single stretch of the trip, so an early start matters.</p></div></div>
+      <div class="stop"><div class="time">~12-12:30pm</div><div class="content"><strong>Enter park, south entrance</strong></div></div>
+      <div class="stop"><div class="time">12:30-3pm</div><div class="content"><strong>Rim Village · Discovery Point · Watchman Overlook</strong><span class="tag flag">Essentials, no hiking</span><p>~2.5hrs. Exit back south the way you came — Union Creek sits south of the entrance, so this one's a there-and-back rather than a through-route.</p></div></div>
+      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Maple Leaf Motel, Union Creek</strong><span class="tag book">Booked</span><p>~15 min from the park entrance. Rustic, limited wifi/cell service.</p></div></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-R2"></div></div>
+      <div class="map-caption"><span>Eureka → Crater Lake → Union Creek</span><span>~268 mi</span></div>
     </div>
   </div>
 
   <div class="day">
     <div class="day-head">
-      <div><div class="date">Fri · Aug 14</div><h3>Crescent City → Crater Lake (day-stop) → Roseburg, OR</h3></div>
-      <div class="meta">~274 mi drive + ~2.5-3h at the rim · ~8.5-9h total day</div>
+      <div><div class="date">Sat · Aug 15</div><h3>Union Creek → Redmond, WA</h3></div>
+      <div class="meta">~455 mi · ~8h drive — the long day, start right after breakfast</div>
     </div>
     <div class="day-body">
-      <div class="callout urgent">This is the day that gets meaningfully harder in Option B. Crescent City is 172 mi / ~3.5hrs from the park (vs Medford's 88 mi / 2hrs) — the extra distance lands entirely on the front half of an already long day.</div>
-      <div class="stop"><div class="time">7-7:30am</div><div class="content"><strong>Depart Crescent City via US-199</strong><p>Earlier start needed than Option A to keep the same arrival window at the park.</p></div></div>
-      <div class="stop"><div class="time">~10:30-11am</div><div class="content"><strong>Enter park, south entrance</strong><p>Still lands in reasonable late-morning light, just later in the day's schedule than Option A.</p></div></div>
-      <div class="stop"><div class="time">11am-1:30/2pm</div><div class="content"><strong>Rim Village · Discovery Point · Watchman Overlook</strong><span class="tag flag">Essentials, no hiking</span><p>Same ~2.5-3hr visit as Option A — enter south, exit north via Hwy 138.</p></div></div>
-      <div class="stop"><div class="time">2-4:30pm</div><div class="content"><strong>North Entrance → Roseburg via Hwy 138</strong></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Roseburg, OR</strong><span class="tag book">Book ahead</span><p>A later, more tiring arrival than Option A's Friday — worth weighing against the group's energy by this point in the trip.</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-B2"></div></div>
-      <div class="map-caption"><span>Crescent City → Crater Lake → Roseburg</span><span>274 mi</span></div>
+      <div class="stop"><div class="time">Just after breakfast</div><div class="content"><strong>Rogue River Gorge Viewpoint</strong><span class="tag flag">Scenic</span><p>Right at Union Creek — 15 min, collapsed lava-tube gorge, easy walk.</p></div></div>
+      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart via OR-230 → OR-138, the Rogue-Umpqua Scenic Byway</strong><span class="tag flag">"Highway of Waterfalls"</span><p>~100 mi to Roseburg on a genuinely scenic route — this is where "picturesque spots along the way" mostly comes from today.</p></div></div>
+      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Colliding Rivers, Glide</strong><span class="tag flag">Scenic</span><p>15 min. North Umpqua and Little River meet head-on — one of the only spots like it in the country.</p></div></div>
+      <div class="stop"><div class="time">Afternoon</div><div class="content"><strong>Skinner Butte Park, Eugene</strong><span class="tag flag">Scenic</span><p>Free, right off I-5. City viewpoint over the Willamette River.</p></div></div>
+      <div class="stop"><div class="time">Nightfall</div><div class="content"><strong>🏠 Arrive Redmond, WA</strong><p>A genuinely long day — worth an early, unhurried start rather than a leisurely breakfast.</p></div></div>
+      <div class="map-wrap"><div class="leaflet-map" id="map-R3"></div></div>
+      <div class="map-caption"><span>Union Creek → Redmond</span><span>~455 mi</span></div>
     </div>
   </div>
 
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Sat · Aug 15</div><h3>Roseburg, OR → Redmond, WA</h3></div>
-      <div class="meta">~354 mi · ~5h47m drive</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Roseburg</strong><p>Identical to Option A's final day — same route, same distance.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Skinner Butte Park, Eugene</strong><span class="tag flag">Scenic</span><p>Free, right off I-5. City viewpoint over the Willamette River, easy short walk.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>🏠 Arrive Redmond, WA</strong></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-B3"></div></div>
-      <div class="map-caption"><span>Roseburg → Redmond</span><span>354 mi</span></div>
-    </div>
-  </div>
-
-  <div class="callout">
-    <strong>Bottom line:</strong> choose Option B only if the Highway 101 redwood coast on Thursday is worth more to the group than an easier Friday. If Friday fatigue (grandparents, kids, plus touring a national park) is the bigger risk, Option A is the lower-risk pick.
-  </div>
-</div>
-<!-- ======================= OPTION C ======================= -->
-<div class="tab-panel" id="tab-optionC">
-  <div class="hero">
-    <div class="eyebrow">Return skipping Crater Lake</div>
-    <h2>Option C — stop-and-go scenic, no Crater Lake</h2>
-    <p class="lede">Straight up I-5, no detour east to the park. The miles and time saved get reinvested into more, shorter stops spread across three easy days instead of one long park visit — a historic waterfront, mountain vista points, a river swimming hole, and a waterfall hike. No day exceeds ~5-6.5hrs of actual driving.</p>
-    <div class="stat-row">
-      <div class="stat"><div class="n">3</div><div class="l">Return days</div></div>
-      <div class="stat"><div class="n">~876</div><div class="l">Return miles</div></div>
-      <div class="stat"><div class="n">6</div><div class="l">Stop-and-go stops</div></div>
-      <div class="stat"><div class="n">Sat eve</div><div class="l">Arrival</div></div>
-    </div>
-  </div>
-
-  <div class="compare-note">
-    <strong>Aug 7 – Aug 12</strong> are identical to Options A and B — see the <strong>Journey to Danville</strong> and <strong>SF &amp; Santa Cruz</strong> tabs. This tab covers the return leg only, Thursday through Saturday, staying on I-5 the whole way rather than detouring to Crater Lake.
-  </div>
-
-  <div class="section-label">Return — skipping Crater Lake</div>
-
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Thu · Aug 13</div><h3>Santa Cruz → Redding, CA</h3></div>
-      <div class="meta">~276 mi · ~4h15m drive</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Santa Cruz via I-5/I-80</strong><p>The shortest day of any return option — real slack for a proper stop.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Old Sacramento Waterfront</strong><span class="tag flag">Scenic</span><p>Historic 1800s riverfront district right on the route. Walkable, shops and saloons, the Tower Bridge over the Sacramento River. ~45 min.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Redding, CA</strong><span class="tag book">Book ahead</span><p>Short day, early arrival — good recovery day after four nights in the Bay Area.</p></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-C1"></div></div>
-      <div class="map-caption"><span>Santa Cruz → Redding</span><span>276 mi</span></div>
-    </div>
-  </div>
-
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Fri · Aug 14</div><h3>Redding, CA → Eugene, OR</h3></div>
-      <div class="meta">~316 mi · ~5h drive</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Depart Redding via I-5</strong></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Shasta Valley Vista Point</strong><span class="tag flag">Scenic</span><p>Quick pull-off north of Yreka — big Mount Shasta view, no detour.</p></div></div>
-      <div class="stop"><div class="time">Early afternoon</div><div class="content"><strong>TouVelle State Recreation Site, near Medford</strong><span class="tag flag">Scenic</span><p>A genuine stop-and-go stop — riverside picnic tables, a Rogue River swimming/wading spot, easy walking. Good stretch break for kids and grandparents alike.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>Overnight — Eugene, OR</strong><span class="tag book">Book ahead</span></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-C2"></div></div>
-      <div class="map-caption"><span>Redding → Eugene</span><span>316 mi</span></div>
-    </div>
-  </div>
-
-  <div class="day">
-    <div class="day-head">
-      <div><div class="date">Sat · Aug 15</div><h3>Eugene, OR → Redmond, WA</h3></div>
-      <div class="meta">~284 mi + Silver Falls detour · ~5-5.5h total</div>
-    </div>
-    <div class="day-body">
-      <div class="stop"><div class="time">Morning</div><div class="content"><strong>Skinner Butte Park, Eugene</strong><span class="tag flag">Scenic</span><p>Free, easy walk right by the hotel before departing — city viewpoint over the Willamette River.</p></div></div>
-      <div class="stop"><div class="time">Midday</div><div class="content"><strong>Silver Falls State Park</strong><span class="tag flag">Headline scenic stop</span><p>~25 min detour off I-5 near Salem. The South Falls loop (~30-40 min) is the highlight — walk-behind waterfall, one of the most photogenic short hikes in Oregon. The full Trail of Ten Falls is 8mi and not realistic for this stop; South Falls alone is worth it.</p></div></div>
-      <div class="stop"><div class="time">Evening</div><div class="content"><strong>🏠 Arrive Redmond, WA</strong></div></div>
-      <div class="map-wrap"><div class="leaflet-map" id="map-C3"></div></div>
-      <div class="map-caption"><span>Eugene → Redmond</span><span>284 mi + detour</span></div>
-    </div>
-  </div>
-
-  <div class="callout">
-    <strong>Bottom line:</strong> this is the lowest-risk, most kid-and-grandparent-friendly return option — no day tops ~5h drive time, and every stop is short, easy walking with restrooms and parking on site. The trade-off is missing Crater Lake itself. If the group has already decided Crater Lake matters more than an easy return, use Option A or B instead.
+  <div class="callout urgent">
+    ⚠️ <strong>Honest flag on Saturday:</strong> ~8 hours of actual driving is beyond the group's usual 6-7hr cap. It's the trade-off for staying close to Crater Lake at Union Creek rather than pushing further Friday night. If that's too long once you're living it, Roseburg or Eugene are both realistic places to call it a night instead and finish Sunday morning.
   </div>
 </div>
 <!-- ======================= ARCHIVE ======================= -->
@@ -692,10 +568,10 @@ const LEGS = {
   "map-overview": [
     ["Redmond, WA",47.673988,-122.121512],
     ["Grants Pass, OR",42.4632676,-123.321966],
-    ["Danville, CA",37.8215929,-121.9999606],
-    ["Santa Cruz, CA",36.9741275,-122.028807],
-    ["Medford, OR",42.3230112,-122.8767396],
+    ["San Jose, CA",37.33874,-121.8852525],
+    ["Eureka, CA",40.8020772,-124.1636729],
     ["Crater Lake NP",42.9097615,-122.1450747],
+    ["Union Creek, OR",42.9071071,-122.444247],
     ["Roseburg, OR",43.2135109,-123.3412844],
     ["Redmond, WA",47.673988,-122.121512]
   ],
@@ -713,66 +589,49 @@ const LEGS = {
     ["Yaks on the 5, Dunsmuir",41.2229711,-122.2761406],
     ["Mt Shasta Vista, Castella",41.132771,-122.3216945],
     ["Sundial Bridge, Redding",40.5922306,-122.3774861],
-    ["Danville, CA (arrive)",37.8215929,-121.9999606]
+    ["San Jose, CA (arrive)",37.33874,-121.8852525]
   ],
-  "map-A3": [
-    ["Danville, CA",37.8215929,-121.9999606],
+  "map-SJ1": [
+    ["San Jose, CA",37.33874,-121.8852525],
     ["Golden Gate Vista Point",37.8077876,-122.4752007],
     ["Sausalito",37.8590937,-122.4852507],
     ["Fisherman's Wharf",37.8085771,-122.4125282],
     ["Ghirardelli Square",37.8059329,-122.4232589],
-    ["Danville, CA (return)",37.8215929,-121.9999606]
+    ["San Jose, CA (return)",37.33874,-121.8852525]
   ],
-  "map-A4": [
-    ["Danville, CA",37.8215929,-121.9999606],
-    ["Santa Cruz, CA",36.9645218,-122.0166672]
+  "map-SJ2": [
+    ["San Jose, CA",37.33874,-121.8852525],
+    ["Mystery Spot",37.0088,-122.0011],
+    ["Santa Cruz Beach Boardwalk",36.9645218,-122.0166672],
+    ["Mt Hamilton (Perseids, evening)",37.341413,-121.6429102],
+    ["San Jose, CA (return)",37.33874,-121.8852525]
   ],
-  "map-A5": [
-    ["Santa Cruz, CA",36.9741275,-122.028807],
-    ["Whiskeytown Lake",40.6150137,-122.5201679],
-    ["Medford, OR",42.3230112,-122.8767396]
+  "map-SJ3": [
+    ["San Jose, CA",37.33874,-121.8852525],
+    ["17-Mile Drive, Pacific Grove Gate",36.6133032,-121.9326037],
+    ["Bixby Creek Bridge",36.3714835,-121.901924],
+    ["McWay Falls",36.1578259,-121.6721628],
+    ["Pfeiffer Big Sur SP (Perseids, evening)",36.1588246,-121.5267654],
+    ["San Jose, CA (return)",37.33874,-121.8852525]
   ],
-  "map-A6": [
-    ["Medford, OR",42.3230112,-122.8767396],
+  "map-R1": [
+    ["San Jose, CA (depart)",37.33874,-121.8852525],
+    ["Jenner Lookout Point",38.4525407,-123.1283422],
+    ["Point Arena Lighthouse",38.9547347,-123.740523],
+    ["Mendocino Village",39.3076744,-123.7994591],
+    ["Eureka, CA (overnight)",40.8020772,-124.1636729]
+  ],
+  "map-R2": [
+    ["Eureka, CA (depart)",40.8020772,-124.1636729],
     ["Crater Lake NP, Rim Village",42.9097615,-122.1450747],
-    ["Roseburg, OR",43.2135109,-123.3412844]
+    ["Union Creek, OR (overnight)",42.9071071,-122.444247]
   ],
-  "map-A7": [
-    ["Roseburg, OR",43.2135109,-123.3412844],
+  "map-R3": [
+    ["Union Creek, OR (depart)",42.9071071,-122.444247],
+    ["Rogue River Gorge Viewpoint",42.909992,-122.4435334],
+    ["Colliding Rivers, Glide",43.2980044,-123.1030052],
     ["Skinner Butte Park, Eugene",44.0588959,-123.0926635],
-    ["Redmond, WA",47.673988,-122.121512]
-  ],
-  "map-B1": [
-    ["Santa Cruz, CA",36.9741275,-122.028807],
-    ["Avenue of the Giants",40.3081954,-123.9088866],
-    ["Trees of Mystery",41.584849,-124.086106],
-    ["Crescent City, CA",41.7557501,-124.2025913]
-  ],
-  "map-B2": [
-    ["Crescent City, CA",41.7557501,-124.2025913],
-    ["Crater Lake NP, Rim Village",42.9097615,-122.1450747],
-    ["Roseburg, OR",43.2135109,-123.3412844]
-  ],
-  "map-B3": [
-    ["Roseburg, OR",43.2135109,-123.3412844],
-    ["Skinner Butte Park, Eugene",44.0588959,-123.0926635],
-    ["Redmond, WA",47.673988,-122.121512]
-  ],
-  "map-C1": [
-    ["Santa Cruz, CA",36.9741275,-122.028807],
-    ["Old Sacramento Waterfront",38.5825775,-121.5044442],
-    ["Redding, CA",40.5865,-122.3917]
-  ],
-  "map-C2": [
-    ["Redding, CA",40.5865,-122.3917],
-    ["Shasta Valley Vista Point",41.7775649,-122.583228],
-    ["TouVelle State Recreation Site",42.4418167,-122.8860188],
-    ["Eugene, OR",44.0397364,-123.0923519]
-  ],
-  "map-C3": [
-    ["Eugene, OR (Skinner Butte)",44.0588959,-123.0926635],
-    ["Silver Falls State Park",44.8697025,-122.6370076],
-    ["Redmond, WA",47.673988,-122.121512]
+    ["Redmond, WA (home)",47.673988,-122.121512]
   ]
 };
 
